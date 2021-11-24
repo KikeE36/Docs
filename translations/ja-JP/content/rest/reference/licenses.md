@@ -1,11 +1,15 @@
 ---
 title: ライセンス
+intro: The Licenses API lets you to retrieve popular open source licenses and information about a particular project's license file.
 redirect_from:
   - /v3/licenses
 versions:
-  free-pro-team: '*'
-  enterprise-server: '*'
-  github-ae: '*'
+  fpt: '*'
+  ghes: '*'
+  ghae: '*'
+topics:
+  - API
+miniTocMaxHeadingLevel: 3
 ---
 
 ライセンス API は、広く利用されているオープンソースライセンスに関するメタデータと、特定のプロジェクトのライセンスファイルに関する情報を返します。
@@ -16,10 +20,10 @@ versions:
 
 **注釈:** 以下のエンドポイントも、リポジトリのライセンス情報を返します。
 
-- [リポジトリの Get](/rest/reference/repos#get-a-repository)
+- [リポジトリの取得](/rest/reference/repos#get-a-repository)
 - [ユーザのリポジトリの一覧表示](/rest/reference/repos#list-repositories-for-a-user)
 - [Organization リポジトリの一覧表示](/rest/reference/repos#list-organization-repositories)
-- [一覧表示のフォーク](/rest/reference/repos#list-forks)
+- [フォークの一覧表示](/rest/reference/repos#list-forks)
 - [ユーザが Watch しているリポジトリの一覧表示](/rest/reference/activity#list-repositories-watched-by-a-user)
 - [Team リポジトリの一覧表示](/rest/reference/teams#list-team-repositories)
 

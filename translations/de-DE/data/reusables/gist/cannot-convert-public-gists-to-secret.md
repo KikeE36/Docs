@@ -1,1 +1,1 @@
-Nachdem Du einen Gist erstellt hast, kannst Du ihn nicht von öffentlich in geheim umwandeln.
+After creating a gist, you cannot convert it from {% ifversion ghae %}internal{% else %}public{% endif %} to secret.
